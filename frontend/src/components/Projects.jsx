@@ -1,10 +1,11 @@
 import React, { useMemo, useState } from 'react';
 import * as Dialog from '@radix-ui/react-dialog';
 import { ArrowRight, ArrowUpRight, Building2, ExternalLink, Github, X } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { projects } from '../data/mock';
 
 // Orden editorial de los proyectos destacados del portafolio.
-const spotlightOrder = [20, 19, 18, 17, 15, 8, 10, 14, 16, 13, 6, 9, 12, 11, 7];
+const spotlightOrder = [21, 20, 19, 18, 17, 15, 8, 10, 14, 16, 13, 6, 9, 12, 11, 7];
 
 const categoryLabel = (category) => {
   if (category === 'Web App') return 'WEB APPLICATION';
@@ -130,7 +131,7 @@ const Projects = () => {
                     {project.requiresDemoNotice && <Building2 aria-label="Proyecto empresarial" />}
                   </div>
 
-                  <p className="work-v2-role">{roleLabel(project.category)}</p>
+                  <p className="work-v2-role">{project.award ? `${project.award} · ${roleLabel(project.category)}` : roleLabel(project.category)}</p>
                   <p className="work-v2-description">{project.description}</p>
                   {project.note && (
                     <p className="work-v2-description">
@@ -144,7 +145,11 @@ const Projects = () => {
                   </div>
 
                   <div className="work-v2-actions">
-                    {project.demoUrl ? (
+                    {project.detailPath ? (
+                      <Link to={project.detailPath} className="work-v2-primary-action">
+                        Ver caso <ArrowUpRight />
+                      </Link>
+                    ) : project.demoUrl ? (
                       <button type="button" onClick={() => openProjectDemo(project)} className="work-v2-primary-action">
                         View project <ArrowUpRight />
                       </button>

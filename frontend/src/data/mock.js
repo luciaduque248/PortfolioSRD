@@ -14,6 +14,7 @@ import servichatCoverImg from "../images/cover_projects/Servichat_portada.png";
 import aureaCoverImg from "../images/cover_projects/AUREA_portada.png";
 import seisafeCoverImg from "../images/cover_projects/SeiSafe_portada.png";
 import synapseCoverImg from "../images/cover_projects/synapse_portada.png";
+import veridiaCover from "../images/veridia-cover.png";
 
 export const personalInfo = {
   name: "Sara Duque",
@@ -30,6 +31,18 @@ export const personalInfo = {
 };
 
 export const projects = [
+  {
+    id: 21,
+    name: "VERIDIA",
+    description: "Sistema cívico para seguir ayudas públicas, conectar ciudadanía y entidades, y hacer visible el recorrido de los recursos.",
+    image: veridiaCover,
+    technologies: ["Astro", "React", "Tailwind CSS", "Hono", "Cloudflare Workers", "D1"],
+    demoUrl: "https://govtech-frontend-users.i-montes.workers.dev/",
+    githubUrl: "https://github.com/i-montes/govtech-frontend-users",
+    category: "Web App",
+    detailPath: "/proyectos/veridia",
+    award: "Ganador · Track de Transparencia · GovTech Hackathon 2026"
+  },
   {
     id: 6,
     name: "Country Explorer",
