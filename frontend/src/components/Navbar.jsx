@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import * as Dialog from '@radix-ui/react-dialog';
+import { useLocation, useNavigate } from 'react-router-dom';
 import { ArrowUpRight, Menu, Moon, Sun, X } from 'lucide-react';
 import { scrollToId } from '../utils/motion';
 import { personalInfo } from '../data/mock';
@@ -24,6 +25,9 @@ const navItems = [
 ];
 
 const Navbar = () => {
+  const location = useLocation();
+  const navigate = useNavigate();
+  const isHome = location.pathname === '/';
   const [theme, setTheme] = useState(getInitialTheme);
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -78,6 +82,10 @@ const Navbar = () => {
   const goTo = (id) => {
     setMenuOpen(false);
     setActiveSection(id);
+    if (!isHome) {
+      navigate(`/#${id}`);
+      return;
+    }
     window.setTimeout(() => scrollToId(id), 20);
   };
 
@@ -100,8 +108,8 @@ const Navbar = () => {
               key={id}
               type="button"
               onClick={() => goTo(id)}
-              className={`site-desktop-nav-link ${activeSection === id ? 'is-active' : ''}`}
-              aria-current={activeSection === id ? 'page' : undefined}
+              className={`site-desktop-nav-link ${(isHome ? activeSection === id : id === 'proyectos') ? 'is-active' : ''}`}
+              aria-current={isHome && activeSection === id ? 'location' : undefined}
             >
               {label}
             </button>
@@ -130,6 +138,7 @@ const Navbar = () => {
               <Dialog.Content className="menu-panel">
                 <div className="menu-panel-top">
                   <Dialog.Title className="menu-title">Navigation</Dialog.Title>
+                  <Dialog.Description className="sr-only">Ir a una sección del portafolio de Sara Duque.</Dialog.Description>
                   <Dialog.Close asChild>
                     <button type="button" className="header-round-button menu-close" aria-label="Cerrar menú">
                       <X />
