@@ -28,10 +28,7 @@ const ExternalLink = ({ href, children, className = 'case-link' }) => (
 
 function VeridiaCaseStudy() {
   useEffect(() => {
-    const previousTitle = document.title;
-    document.title = 'VERIDIA — Frontend & UI/UX | Sara Duque';
     window.scrollTo({ top: 0, behavior: 'instant' });
-    return () => { document.title = previousTitle; };
   }, []);
 
   return (

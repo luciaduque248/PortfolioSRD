@@ -1,0 +1,25 @@
+{
+  "origin": "https://saraduque.dev",
+  "name": "Sara Duque",
+  "language": "es",
+  "sameAs": [
+    "https://github.com/luciaduque248",
+    "https://www.linkedin.com/in/sara-duque-desarrolladora-frontend"
+  ],
+  "pages": {
+    "/": {
+      "title": "Sara — Frontend Developer | Portfolio",
+      "description": "Sara Duque: desarrollo frontend web y mobile, diseño UX/UI e interfaces con React, TypeScript y React Native. Explora mis proyectos y casos de estudio.",
+      "image": "/social/sara-duque.png",
+      "imageSource": "src/images/portraits/Portrait_Sara_fondoBlanco.PNG",
+      "imageAlt": "Sara Duque, desarrolladora frontend y diseñadora UX/UI"
+    },
+    "/proyectos/veridia": {
+      "title": "VERIDIA — Frontend & UI/UX | Sara Duque",
+      "description": "Caso de estudio de VERIDIA: participación de Sara Duque en frontend y UI/UX para el seguimiento de ayudas públicas en la GovTech Hackathon 2026.",
+      "image": "/social/veridia.png",
+      "imageSource": "src/images/veridia-cover.png",
+      "imageAlt": "VERIDIA, plataforma de seguimiento de ayudas públicas"
+    }
+  }
+}

@@ -58,7 +58,7 @@
   },
   "scripts": {
     "start": "craco start",
-    "build": "craco build",
+    "build": "craco build && node scripts/generate-seo.cjs",
     "test": "craco test"
   },
   "browserslist": {

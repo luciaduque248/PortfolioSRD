@@ -1,4 +1,14 @@
-# Getting Started with Create React App
+# Portfolio de Sara Duque
+
+Sitio oficial: [saraduque.dev](https://saraduque.dev).
+
+React 19, React Router 7, Create React App 5 y CRACO 7; Tailwind y CSS existentes. Hosting en Vercel, proyecto `portfolio-srd`, raíz `frontend`, salida `build`.
+
+Rutas indexables: `/` y `/proyectos/veridia`. `src/data/site-seo.json` centraliza metadatos. `scripts/generate-seo.cjs` genera HTML por ruta, imágenes sociales y sitemap al compilar; `RouteSeo` mantiene esos metadatos al navegar. Las rutas desconocidas conservan la interfaz con HTML 404 y `noindex`.
+
+`npm.cmd run build` incluye diagnósticos de ESLint de CRA. No hay script independiente de lint. Consulta [publicación y verificación del dominio](../docs/domain-migration.md).
+
+## Documentación de Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 

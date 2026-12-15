@@ -1,6 +1,7 @@
 import React, { lazy, Suspense, useEffect } from 'react';
 import { BrowserRouter as Router, Route, Routes, useLocation } from 'react-router-dom';
 import Portfolio from './components/Portfolio';
+import RouteSeo from './components/RouteSeo';
 const VeridiaCaseStudy = lazy(() => import('./components/VeridiaCaseStudy'));
 import './App.css';
 
@@ -24,6 +25,7 @@ function RouteScroll() {
 function App() {
   return (
     <Router>
+      <RouteSeo />
       <RouteScroll />
       <div className="App">
         <Routes>

@@ -23,3 +23,15 @@ Base: commit `9001ac2` en `main`. Entrega validada y publicación en `main` auto
 ### Preferencia confirmada
 
 Toda ampliación futura debe conservar el sistema visual del portafolio vigente. La identidad de cada proyecto se presenta en su portada/capturas, dentro de la composición, temas y navegación del portafolio. Aplicar `AGENTS.md` antes de cambios adicionales.
+
+## 2026-12-14 — Dominio profesional y SEO (pendiente de publicación)
+
+Base 1cd8b32; cambios locales sin commit, push ni despliegue. Metadatos por ruta en HTML inicial y navegación, sitemap generado, robots y manifest, imágenes sociales existentes, redirección limitada al host anterior y fallback 404/noindex preparados. Se preservaron estilos, animaciones, proyectos e integraciones.
+
+Search Console: propiedad Dominio verificada mediante el TXT real añadido en Cloudflare. Datos en procesamiento; sitemap pendiente hasta desplegar XML válido. Cloudflare DNSSEC deshabilitado, sin DS/DNSKEY públicos ni SERVFAIL observado. No se cambiaron CNAME, DNS only, nameservers ni registros heredados.
+
+Build y diagnósticos ESLint correctos; test runner CI sin tests existentes, código 0. HTML/XML y recursos validados; navegación, canonicals y temas a 320/390/768/1024/1440 sin desbordamientos. CSS compilado conserva hashes; Lighthouse no disponible. Advertencias preexistentes de Browserslist y fs.F_OK. Detalle, limitaciones y comandos: docs/domain-migration.md.
+
+GitHub y LinkedIn auditados, sin cambios públicos; README de perfil preparado fuera del repo. Identidad para documentos futuros centralizada en el toolkit local; no se buscaron ni modificaron documentos profesionales antiguos en el alcance actualizado. La publicación de ambos repositorios y perfiles requiere aprobación nueva; DNSSEC requiere autorización independiente.
+
+Publicacion de esta entrega autorizada por la propietaria; DNSSEC sigue excluido. Se usara el conector GitHub porque la terminal no tiene red y gh no tiene autenticacion valida. Estado final por verificar.

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "routes": [
+    {
+      "src": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "portfolio-srd.vercel.app"
+        }
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "https://saraduque.dev/$1"
+      }
+    },
+    {
+      "src": "/index(?:\\.html)?",
+      "status": 308,
+      "headers": {
+        "Location": "/"
+      }
+    },
+    {
+      "src": "/proyectos/veridia(?:\\.html|/)",
+      "status": 308,
+      "headers": {
+        "Location": "/proyectos/veridia"
+      }
+    },
+    {
+      "src": "/proyectos/veridia",
+      "dest": "/proyectos/veridia.html"
+    },
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "/.*",
+      "dest": "/404.html",
+      "status": 404
+    }
+  ]
+}
